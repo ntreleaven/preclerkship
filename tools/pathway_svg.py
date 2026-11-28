@@ -63,6 +63,7 @@ Spec shape (every coordinate is in px on a canvas `width` wide, default 920):
 """
 
 import argparse
+import base64
 import json
 import logging
 import os
@@ -254,12 +255,20 @@ class Chart(object):
         x, y, w = node["x"], node["y"] + dy, node["w"]
         rows = self.layout_text(node, w)
         block = sum(r[3] for r in rows) - rows[-1][3] + (TITLE_SIZE if rows[-1][1] == "bold" else BODY_SIZE)
-        h = node.get("h") or round(block + 2 * PAD_Y + 4)
-        if h < block + 2 * PAD_Y - 2:
+        img = node.get("img")   # optional picture under the text: {"file": repo path, "w", "h"}
+        img_h = img["h"] + PAD_Y if img else 0
+        h = node.get("h") or round(block + 2 * PAD_Y + 4 + img_h)
+        if h < block + 2 * PAD_Y - 2 + img_h:
             self.errors.append("%s: h=%s is too short for its text (needs %.0f)"
                                % (node.get("id"), h, block + 2 * PAD_Y))
         self.rect(x, y, w, h, fill, stroke_override or stroke, stroke_width)
-        cy = y + (h - block) / 2 + (TITLE_SIZE if rows[0][1] == "bold" else BODY_SIZE) * 0.8
+        cy = y + (h - img_h - block) / 2 + (TITLE_SIZE if rows[0][1] == "bold" else BODY_SIZE) * 0.8
+        if img:   # embedded, so the picture travels with the svg (an <img>-loaded svg fetches nothing)
+            raw = (Path(__file__).resolve().parent.parent / img["file"]).read_bytes()
+            mime = {".png": "png", ".jpg": "jpeg", ".jpeg": "jpeg", ".webp": "webp"}[Path(img["file"]).suffix.lower()]
+            self.parts.append('<image x="%.1f" y="%.1f" width="%s" height="%s" href="data:image/%s;base64,%s"/>'
+                              % (x + (w - img["w"]) / 2, y + h - PAD_Y - img["h"], img["w"], img["h"],
+                                 mime, base64.b64encode(raw).decode("ascii")))
         shift = 0
         if node.get("tube"):   # beside the list lines, from the first to the last
             first = next(i for i, r in enumerate(rows) if len(r) > 4)

@@ -1,0 +1,94 @@
+{
+ "name": "head and neck autonomic ganglia overview",
+ "title": "The five autonomic ganglia of the head and neck: four parasympathetic ganglia (ciliary, pterygopalatine, submandibular, otic) take fibres in on cranial nerve III, VII or IX and send them out on a trigeminal branch, and the sympathetic superior cervical ganglion opposes all four through the carotid arteries; each column gives a memory key, the nerve in, the nerve out, the key job and what is lost, with a third nerve palsy for the ciliary ganglion and Horner syndrome for the superior cervical ganglion",
+ "col_w": 180,
+ "root": {
+  "title": "Head and neck: 4 parasympathetic ganglia + 1 sympathetic",
+  "lines": [
+   "each is named for where it sits, and supplies its neighbour"
+  ],
+  "img": {"src": "../img/neuro-w13-12_2/ganglia-slide.jpg", "w": 680, "h": 399, "alt": "Cranial parasympathetic ganglia: parasympathetic branches (red) hitch rides with trigeminal branches (black) to their targets; sympathetics (blue) from the superior cervical ganglion along the carotid; what each division does at the eye, lacrimal gland, nasal mucosa, submandibular and parotid glands"}
+ },
+ "groups": [
+  {
+   "id": "g_ps",
+   "cols": [0, 3],
+   "title": "PARASYMPATHETIC (rest and digest)",
+   "lines": [
+    "• ODD NERVES: 3, 7, 9 bring fibres IN, 5 carries them OUT",
+    "• CRANIOSACRAL: here CN III, VII, IX",
+    "• long pre-synaptic, synapse near the target"
+   ]
+  },
+  {
+   "id": "g_s",
+   "cols": [4, 4],
+   "title": "SYMPATHETIC (fight or flight)",
+   "lines": [
+    "• THORACOLUMBAR: head from T1-T3",
+    "• synapses in the chain",
+    "• rides the carotid arteries"
+   ]
+  }
+ ],
+ "sections": ["head", "key", "in", "out", "job", "lost"],
+ "row_names": {
+  "key": "MEMORY KEY",
+  "in": "IN ON",
+  "out": "OUT ON",
+  "job": "KEY JOB",
+  "lost": "IF LOST"
+ },
+ "columns": [
+  {
+   "id": "ciliary",
+   "colour": "teal",
+   "head": [[["h", "Ciliary", ["behind the eye"]]]],
+   "key": [[["t", "C = Constrict + Close focus", []]]],
+   "in": [[["w", "CN III", ["• Edinger-Westphal nucleus"]]]],
+   "out": [[["w", "Short ciliary nerves", []]]],
+   "job": [[["w", "PUPIL + LENS", ["• sphincter pupillae: constrict", "• ciliary m.: near focus"]]]],
+   "lost": [[["bad", "CN III PALSY", ["• dilated pupil", "• no accommodation", "• + LPS: complete ptosis"]]]]
+  },
+  {
+   "id": "pterygopalatine",
+   "colour": "blue",
+   "head": [[["h", "Pterygopalatine", ["pterygopalatine fossa"]]]],
+   "key": [[["t", "P = Palate, nose + tears", []]]],
+   "in": [[["w", "CN VII", ["• superior salivatory nucleus", "• greater petrosal nerve"]]]],
+   "out": [[["w", "V2 (maxillary)", ["• to the lacrimal gland"]]]],
+   "job": [[["w", "TEARS", ["• nose, palate, pharynx mucosa"]]]],
+   "lost": [[["warn", "Dry eye", ["• dry nose"]]]]
+  },
+  {
+   "id": "submandibular",
+   "colour": "olive",
+   "head": [[["h", "Submandibular", ["under the mandible"]]]],
+   "key": [[["t", "S = both Sub- glands", []]]],
+   "in": [[["w", "CN VII", ["• superior salivatory nucleus", "• chorda tympani"]]]],
+   "out": [[["w", "Lingual nerve (V3)", []]]],
+   "job": [[["w", "SALIVA", ["• submandibular gland", "• sublingual gland"]]]],
+   "lost": [[["warn", "Less saliva", []]]]
+  },
+  {
+   "id": "otic",
+   "colour": "purple",
+   "head": [[["h", "Otic", ["below foramen ovale"]]]],
+   "key": [[["t", "O = by the ear: parOtid", ["~par-otid = beside the ear"]]]],
+   "in": [[["w", "CN IX", ["• INFERIOR salivatory nucleus", "• lesser petrosal nerve"]]]],
+   "out": [[["w", "Auriculotemporal (V3)", []]]],
+   "job": [[["w", "SALIVA", ["• PAROTID gland"]]]],
+   "lost": [[["warn", "Less parotid saliva", []]]]
+  },
+  {
+   "id": "scg",
+   "colour": "orange",
+   "head": [[["h", "Superior cervical", ["top of the sympathetic chain"]]]],
+   "key": [[["t", "S = Startled face", ["~wide eyes, big pupils"]]]],
+   "in": [[["w", "T1-T3", ["• climbs the chain unsynapsed"]]]],
+   "out": [[["w", "Carotid arteries", ["• int. carotid, cavernous sinus", "• then hitches onto CN V"]]]],
+   "job": [[["w", "OPPOSES ALL FOUR", ["• dilator pupillae", "• superior tarsal m.", "• facial sweat"]]]],
+   "lost": [[["bad", "HORNER", ["• miosis", "• MILD ptosis (LPS intact)", "• anhidrosis, flushing"]]]]
+  }
+ ]
+}

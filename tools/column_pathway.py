@@ -136,6 +136,10 @@ def build(c: dict) -> dict:
     nodes.append({"id": "root", "x": round(mid - rw / 2), "y": 10, "w": rw, "kind": "dark",
                   "title": root["title"], "lines": root["lines"]})
     rb = 10 + height(root["title"], root.get("lines", []), rw)
+    if root.get("img"):  # a picture inside the root, under its text; src is relative to the chart's page
+        im = root["img"]
+        nodes[-1]["img"] = {"file": "pom2/charts/" + im["src"].removeprefix("../"), "w": im["w"], "h": im["h"]}
+        rb += im["h"] + ps.PAD_Y
 
     g_y = rb + 50
     gh = max(height(g["title"], g.get("lines", []), span(*g["cols"])[1], g.get("tube"))

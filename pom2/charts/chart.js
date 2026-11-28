@@ -76,6 +76,11 @@ function node(o, cls) {
     if (o.tube) { var f = el("div", "withtube"); f.appendChild(tube(o.tube)); f.appendChild(w); w = f; }
     d.appendChild(w);
   }
+  if (o.img) {  // a picture inside the box, under its text (the root's slide); tap for full size
+    var a = el("a", "nimg"); a.href = o.img.src; a.target = "_blank"; a.rel = "noopener";
+    a.addEventListener("click", function (e) { e.stopPropagation(); });
+    var im = el("img"); im.src = o.img.src; im.alt = o.img.alt || ""; a.appendChild(im); d.appendChild(a);
+  }
   return d;
 }
 function span(cols) { return (cols[0] + 1) + " / " + (cols[1] + 2); }

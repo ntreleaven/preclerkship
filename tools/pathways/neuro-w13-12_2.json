@@ -1,0 +1,711 @@
+{
+ "name": "head and neck autonomic ganglia overview",
+ "width": 1036,
+ "title": "The five autonomic ganglia of the head and neck: four parasympathetic ganglia (ciliary, pterygopalatine, submandibular, otic) take fibres in on cranial nerve III, VII or IX and send them out on a trigeminal branch, and the sympathetic superior cervical ganglion opposes all four through the carotid arteries; each column gives a memory key, the nerve in, the nerve out, the key job and what is lost, with a third nerve palsy for the ciliary ganglion and Horner syndrome for the superior cervical ganglion",
+ "kinds": {
+  "ciliary_h": [
+   "#1f6f8b",
+   "#1f6f8b",
+   "#ffffff",
+   "#ffffff"
+  ],
+  "ciliary_t": [
+   "#dceef4",
+   "#1f6f8b",
+   "#1f6f8b",
+   "#18212e"
+  ],
+  "ciliary_w": [
+   "#ffffff",
+   "#1f6f8b",
+   "#1f6f8b",
+   "#18212e"
+  ],
+  "pterygopalatine_h": [
+   "#1f5f9e",
+   "#1f5f9e",
+   "#ffffff",
+   "#ffffff"
+  ],
+  "pterygopalatine_t": [
+   "#dde9f7",
+   "#1f5f9e",
+   "#1f5f9e",
+   "#18212e"
+  ],
+  "pterygopalatine_w": [
+   "#ffffff",
+   "#1f5f9e",
+   "#1f5f9e",
+   "#18212e"
+  ],
+  "submandibular_h": [
+   "#4f6d1f",
+   "#4f6d1f",
+   "#ffffff",
+   "#ffffff"
+  ],
+  "submandibular_t": [
+   "#e7eed9",
+   "#4f6d1f",
+   "#4f6d1f",
+   "#18212e"
+  ],
+  "submandibular_w": [
+   "#ffffff",
+   "#4f6d1f",
+   "#4f6d1f",
+   "#18212e"
+  ],
+  "otic_h": [
+   "#6a4aa8",
+   "#6a4aa8",
+   "#ffffff",
+   "#ffffff"
+  ],
+  "otic_t": [
+   "#ebe4f7",
+   "#6a4aa8",
+   "#6a4aa8",
+   "#18212e"
+  ],
+  "otic_w": [
+   "#ffffff",
+   "#6a4aa8",
+   "#6a4aa8",
+   "#18212e"
+  ],
+  "scg_h": [
+   "#b5600f",
+   "#b5600f",
+   "#ffffff",
+   "#ffffff"
+  ],
+  "scg_t": [
+   "#fbe8d3",
+   "#b5600f",
+   "#b5600f",
+   "#18212e"
+  ],
+  "scg_w": [
+   "#ffffff",
+   "#b5600f",
+   "#b5600f",
+   "#18212e"
+  ]
+ },
+ "bands": [
+  {
+   "x": 40,
+   "y": 737,
+   "w": 190,
+   "h": 758,
+   "fill": "#eef7fa",
+   "stroke": "#1f6f8b"
+  },
+  {
+   "x": 232,
+   "y": 737,
+   "w": 190,
+   "h": 758,
+   "fill": "#eff5fc",
+   "stroke": "#1f5f9e"
+  },
+  {
+   "x": 424,
+   "y": 737,
+   "w": 190,
+   "h": 758,
+   "fill": "#f4f7ee",
+   "stroke": "#4f6d1f"
+  },
+  {
+   "x": 616,
+   "y": 737,
+   "w": 190,
+   "h": 758,
+   "fill": "#f5f1fb",
+   "stroke": "#6a4aa8"
+  },
+  {
+   "x": 836,
+   "y": 737,
+   "w": 190,
+   "h": 758,
+   "fill": "#fdf4ea",
+   "stroke": "#b5600f"
+  }
+ ],
+ "row_labels": [
+  {
+   "x": 23,
+   "y": 863,
+   "h": 80,
+   "text": "MEMORY KEY"
+  },
+  {
+   "x": 23,
+   "y": 983,
+   "h": 96,
+   "text": "IN ON"
+  },
+  {
+   "x": 23,
+   "y": 1119,
+   "h": 96,
+   "text": "OUT ON"
+  },
+  {
+   "x": 23,
+   "y": 1255,
+   "h": 96,
+   "text": "KEY JOB"
+  },
+  {
+   "x": 23,
+   "y": 1391,
+   "h": 96,
+   "text": "IF LOST"
+  }
+ ],
+ "nodes": [
+  {
+   "id": "root",
+   "x": 153,
+   "y": 10,
+   "w": 760,
+   "kind": "dark",
+   "title": "Head and neck: 4 parasympathetic ganglia + 1 sympathetic",
+   "lines": [
+    "each is named for where it sits, and supplies its neighbour"
+   ],
+   "img": {
+    "file": "pom2/charts/img/neuro-w13-12_2/ganglia-slide.jpg",
+    "w": 680,
+    "h": 399
+   }
+  },
+  {
+   "id": "g_ps",
+   "x": 45,
+   "y": 531,
+   "w": 756,
+   "h": 134,
+   "kind": "plain",
+   "title": "PARASYMPATHETIC (rest and digest)",
+   "lines": [
+    "• ODD NERVES: 3, 7, 9 bring fibres IN, 5 carries them OUT",
+    "• CRANIOSACRAL: here CN III, VII, IX",
+    "• long pre-synaptic, synapse near the target"
+   ]
+  },
+  {
+   "id": "g_s",
+   "x": 841,
+   "y": 531,
+   "w": 180,
+   "h": 134,
+   "kind": "plain",
+   "title": "SYMPATHETIC (fight or flight)",
+   "lines": [
+    "• THORACOLUMBAR: head from T1-T3",
+    "• synapses in the chain",
+    "• rides the carotid arteries"
+   ]
+  },
+  {
+   "id": "ciliary_head_0_0",
+   "x": 45,
+   "y": 745,
+   "w": 180,
+   "h": 78,
+   "kind": "ciliary_h",
+   "title": "Ciliary",
+   "lines": [
+    "behind the eye"
+   ]
+  },
+  {
+   "id": "pterygopalatine_head_0_0",
+   "x": 237,
+   "y": 745,
+   "w": 180,
+   "h": 78,
+   "kind": "pterygopalatine_h",
+   "title": "Pterygopalatine",
+   "lines": [
+    "pterygopalatine fossa"
+   ]
+  },
+  {
+   "id": "submandibular_head_0_0",
+   "x": 429,
+   "y": 745,
+   "w": 180,
+   "h": 78,
+   "kind": "submandibular_h",
+   "title": "Submandibular",
+   "lines": [
+    "under the mandible"
+   ]
+  },
+  {
+   "id": "otic_head_0_0",
+   "x": 621,
+   "y": 745,
+   "w": 180,
+   "h": 78,
+   "kind": "otic_h",
+   "title": "Otic",
+   "lines": [
+    "below foramen ovale"
+   ]
+  },
+  {
+   "id": "scg_head_0_0",
+   "x": 841,
+   "y": 745,
+   "w": 180,
+   "h": 78,
+   "kind": "scg_h",
+   "title": "Superior cervical",
+   "lines": [
+    "top of the sympathetic chain"
+   ]
+  },
+  {
+   "id": "ciliary_key_0_0",
+   "x": 45,
+   "y": 863,
+   "w": 180,
+   "h": 80,
+   "kind": "ciliary_t",
+   "title": "C = Constrict + Close focus",
+   "lines": []
+  },
+  {
+   "id": "pterygopalatine_key_0_0",
+   "x": 237,
+   "y": 863,
+   "w": 180,
+   "h": 80,
+   "kind": "pterygopalatine_t",
+   "title": "P = Palate, nose + tears",
+   "lines": []
+  },
+  {
+   "id": "submandibular_key_0_0",
+   "x": 429,
+   "y": 863,
+   "w": 180,
+   "h": 80,
+   "kind": "submandibular_t",
+   "title": "S = both Sub- glands",
+   "lines": []
+  },
+  {
+   "id": "otic_key_0_0",
+   "x": 621,
+   "y": 863,
+   "w": 180,
+   "h": 80,
+   "kind": "otic_t",
+   "title": "O = by the ear: parOtid",
+   "lines": [
+    "~par-otid = beside the ear"
+   ]
+  },
+  {
+   "id": "scg_key_0_0",
+   "x": 841,
+   "y": 863,
+   "w": 180,
+   "h": 80,
+   "kind": "scg_t",
+   "title": "S = Startled face",
+   "lines": [
+    "~wide eyes, big pupils"
+   ]
+  },
+  {
+   "id": "ciliary_in_0_0",
+   "x": 45,
+   "y": 983,
+   "w": 180,
+   "h": 96,
+   "kind": "ciliary_w",
+   "title": "CN III",
+   "lines": [
+    "• Edinger-Westphal nucleus"
+   ]
+  },
+  {
+   "id": "pterygopalatine_in_0_0",
+   "x": 237,
+   "y": 983,
+   "w": 180,
+   "h": 96,
+   "kind": "pterygopalatine_w",
+   "title": "CN VII",
+   "lines": [
+    "• superior salivatory nucleus",
+    "• greater petrosal nerve"
+   ]
+  },
+  {
+   "id": "submandibular_in_0_0",
+   "x": 429,
+   "y": 983,
+   "w": 180,
+   "h": 96,
+   "kind": "submandibular_w",
+   "title": "CN VII",
+   "lines": [
+    "• superior salivatory nucleus",
+    "• chorda tympani"
+   ]
+  },
+  {
+   "id": "otic_in_0_0",
+   "x": 621,
+   "y": 983,
+   "w": 180,
+   "h": 96,
+   "kind": "otic_w",
+   "title": "CN IX",
+   "lines": [
+    "• INFERIOR salivatory nucleus",
+    "• lesser petrosal nerve"
+   ]
+  },
+  {
+   "id": "scg_in_0_0",
+   "x": 841,
+   "y": 983,
+   "w": 180,
+   "h": 96,
+   "kind": "scg_w",
+   "title": "T1-T3",
+   "lines": [
+    "• climbs the chain unsynapsed"
+   ]
+  },
+  {
+   "id": "ciliary_out_0_0",
+   "x": 45,
+   "y": 1119,
+   "w": 180,
+   "h": 96,
+   "kind": "ciliary_w",
+   "title": "Short ciliary nerves",
+   "lines": []
+  },
+  {
+   "id": "pterygopalatine_out_0_0",
+   "x": 237,
+   "y": 1119,
+   "w": 180,
+   "h": 96,
+   "kind": "pterygopalatine_w",
+   "title": "V2 (maxillary)",
+   "lines": [
+    "• to the lacrimal gland"
+   ]
+  },
+  {
+   "id": "submandibular_out_0_0",
+   "x": 429,
+   "y": 1119,
+   "w": 180,
+   "h": 96,
+   "kind": "submandibular_w",
+   "title": "Lingual nerve (V3)",
+   "lines": []
+  },
+  {
+   "id": "otic_out_0_0",
+   "x": 621,
+   "y": 1119,
+   "w": 180,
+   "h": 96,
+   "kind": "otic_w",
+   "title": "Auriculotemporal (V3)",
+   "lines": []
+  },
+  {
+   "id": "scg_out_0_0",
+   "x": 841,
+   "y": 1119,
+   "w": 180,
+   "h": 96,
+   "kind": "scg_w",
+   "title": "Carotid arteries",
+   "lines": [
+    "• int. carotid, cavernous sinus",
+    "• then hitches onto CN V"
+   ]
+  },
+  {
+   "id": "ciliary_job_0_0",
+   "x": 45,
+   "y": 1255,
+   "w": 180,
+   "h": 96,
+   "kind": "ciliary_w",
+   "title": "PUPIL + LENS",
+   "lines": [
+    "• sphincter pupillae: constrict",
+    "• ciliary m.: near focus"
+   ]
+  },
+  {
+   "id": "pterygopalatine_job_0_0",
+   "x": 237,
+   "y": 1255,
+   "w": 180,
+   "h": 96,
+   "kind": "pterygopalatine_w",
+   "title": "TEARS",
+   "lines": [
+    "• nose, palate, pharynx mucosa"
+   ]
+  },
+  {
+   "id": "submandibular_job_0_0",
+   "x": 429,
+   "y": 1255,
+   "w": 180,
+   "h": 96,
+   "kind": "submandibular_w",
+   "title": "SALIVA",
+   "lines": [
+    "• submandibular gland",
+    "• sublingual gland"
+   ]
+  },
+  {
+   "id": "otic_job_0_0",
+   "x": 621,
+   "y": 1255,
+   "w": 180,
+   "h": 96,
+   "kind": "otic_w",
+   "title": "SALIVA",
+   "lines": [
+    "• PAROTID gland"
+   ]
+  },
+  {
+   "id": "scg_job_0_0",
+   "x": 841,
+   "y": 1255,
+   "w": 180,
+   "h": 96,
+   "kind": "scg_w",
+   "title": "OPPOSES ALL FOUR",
+   "lines": [
+    "• dilator pupillae",
+    "• superior tarsal m.",
+    "• facial sweat"
+   ]
+  },
+  {
+   "id": "ciliary_lost_0_0",
+   "x": 45,
+   "y": 1391,
+   "w": 180,
+   "h": 96,
+   "kind": "bad",
+   "title": "CN III PALSY",
+   "lines": [
+    "• dilated pupil",
+    "• no accommodation",
+    "• + LPS: complete ptosis"
+   ]
+  },
+  {
+   "id": "pterygopalatine_lost_0_0",
+   "x": 237,
+   "y": 1391,
+   "w": 180,
+   "h": 96,
+   "kind": "warn",
+   "title": "Dry eye",
+   "lines": [
+    "• dry nose"
+   ]
+  },
+  {
+   "id": "submandibular_lost_0_0",
+   "x": 429,
+   "y": 1391,
+   "w": 180,
+   "h": 96,
+   "kind": "warn",
+   "title": "Less saliva",
+   "lines": []
+  },
+  {
+   "id": "otic_lost_0_0",
+   "x": 621,
+   "y": 1391,
+   "w": 180,
+   "h": 96,
+   "kind": "warn",
+   "title": "Less parotid saliva",
+   "lines": []
+  },
+  {
+   "id": "scg_lost_0_0",
+   "x": 841,
+   "y": 1391,
+   "w": 180,
+   "h": 96,
+   "kind": "bad",
+   "title": "HORNER",
+   "lines": [
+    "• miosis",
+    "• MILD ptosis (LPS intact)",
+    "• anhidrosis, flushing"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "from": "root",
+   "to": "g_ps",
+   "path": "M533.0 481V506H423.0V531"
+  },
+  {
+   "from": "root",
+   "to": "g_s",
+   "path": "M533.0 481V506H931.0V531"
+  },
+  {
+   "from": "ciliary_head_0_0",
+   "to": "ciliary_key_0_0"
+  },
+  {
+   "from": "ciliary_key_0_0",
+   "to": "ciliary_in_0_0"
+  },
+  {
+   "from": "ciliary_in_0_0",
+   "to": "ciliary_out_0_0"
+  },
+  {
+   "from": "ciliary_out_0_0",
+   "to": "ciliary_job_0_0"
+  },
+  {
+   "from": "ciliary_job_0_0",
+   "to": "ciliary_lost_0_0"
+  },
+  {
+   "from": "g_ps",
+   "to": "ciliary_head_0_0",
+   "from_dx": -288
+  },
+  {
+   "from": "pterygopalatine_head_0_0",
+   "to": "pterygopalatine_key_0_0"
+  },
+  {
+   "from": "pterygopalatine_key_0_0",
+   "to": "pterygopalatine_in_0_0"
+  },
+  {
+   "from": "pterygopalatine_in_0_0",
+   "to": "pterygopalatine_out_0_0"
+  },
+  {
+   "from": "pterygopalatine_out_0_0",
+   "to": "pterygopalatine_job_0_0"
+  },
+  {
+   "from": "pterygopalatine_job_0_0",
+   "to": "pterygopalatine_lost_0_0"
+  },
+  {
+   "from": "g_ps",
+   "to": "pterygopalatine_head_0_0",
+   "from_dx": -96
+  },
+  {
+   "from": "submandibular_head_0_0",
+   "to": "submandibular_key_0_0"
+  },
+  {
+   "from": "submandibular_key_0_0",
+   "to": "submandibular_in_0_0"
+  },
+  {
+   "from": "submandibular_in_0_0",
+   "to": "submandibular_out_0_0"
+  },
+  {
+   "from": "submandibular_out_0_0",
+   "to": "submandibular_job_0_0"
+  },
+  {
+   "from": "submandibular_job_0_0",
+   "to": "submandibular_lost_0_0"
+  },
+  {
+   "from": "g_ps",
+   "to": "submandibular_head_0_0",
+   "from_dx": 96
+  },
+  {
+   "from": "otic_head_0_0",
+   "to": "otic_key_0_0"
+  },
+  {
+   "from": "otic_key_0_0",
+   "to": "otic_in_0_0"
+  },
+  {
+   "from": "otic_in_0_0",
+   "to": "otic_out_0_0"
+  },
+  {
+   "from": "otic_out_0_0",
+   "to": "otic_job_0_0"
+  },
+  {
+   "from": "otic_job_0_0",
+   "to": "otic_lost_0_0"
+  },
+  {
+   "from": "g_ps",
+   "to": "otic_head_0_0",
+   "from_dx": 288
+  },
+  {
+   "from": "scg_head_0_0",
+   "to": "scg_key_0_0"
+  },
+  {
+   "from": "scg_key_0_0",
+   "to": "scg_in_0_0"
+  },
+  {
+   "from": "scg_in_0_0",
+   "to": "scg_out_0_0"
+  },
+  {
+   "from": "scg_out_0_0",
+   "to": "scg_job_0_0"
+  },
+  {
+   "from": "scg_job_0_0",
+   "to": "scg_lost_0_0"
+  },
+  {
+   "from": "g_s",
+   "to": "scg_head_0_0",
+   "from_dx": 0
+  }
+ ],
+ "panels": []
+}

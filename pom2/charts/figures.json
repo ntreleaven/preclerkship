@@ -4638,5 +4638,19 @@
    "author": "C. Shoesmith, Symptoms of Cranial Nerve Pathology (PoM 2 lecture slides)",
    "licence": "used with permission, red marks added"
   }
+ },
+ "neuro-w13-12_2": {
+  "ciliary": {
+   "file": "cn3-palsy.png",
+   "caption": "CN III palsy: dilated pupil, eye down and out",
+   "author": "Autonomic Nervous System lecture, PoM 2 Neurology",
+   "licence": "lecture slide, used with permission"
+  },
+  "scg": {
+   "file": "horner.png",
+   "caption": "Horner: small pupil (green), mild ptosis (purple)",
+   "author": "Autonomic Nervous System lecture, PoM 2 Neurology",
+   "licence": "lecture slide, used with permission"
+  }
  }
 }
